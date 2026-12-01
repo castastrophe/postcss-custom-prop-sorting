@@ -1,6 +1,6 @@
 # postcss-custom-prop-sorting
 
-> Built for design-token stylesheets: dependency-aware sorting for CSS custom properties — including nested `var()` fallback chains — with TypeScript types and Node 18+ / PostCSS 8 support.
+> Built for design-token stylesheets: dependency-aware sorting for CSS custom properties — including nested `var()` fallback chains — with TypeScript types and Node 24+ / PostCSS 8 support.
 
 ## Installation
 

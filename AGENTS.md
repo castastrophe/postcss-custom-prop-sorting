@@ -4,7 +4,7 @@ A PostCSS plugin that hoists custom properties to the top of a declaration block
 sorts them dependency-aware, so a property that references another comes after it.
 The whole plugin is `index.js`; `index.d.ts` is generated from its JSDoc.
 
-ESM only, Node >= 18, Yarn 4. `postcss` is a peer dependency; never move it to
+ESM only, Node >= 24 for consumers, Node 26 for development (`.nvmrc`), Yarn 4. `postcss` is a peer dependency; never move it to
 `dependencies`.
 
 ## Commands
@@ -48,7 +48,7 @@ decide before implementing, even when the edit looks trivial:
 - the exported plugin factory signature or the `Options` shape
 - the default `sortOrder` behavior
 - `peerDependencies` (currently `postcss ^8.4.0`)
-- `engines.node` in `package.json`
+- `engines.node` in `package.json` (a drop needs a major changeset that gives each dropped line's maintenance or end-of-life date as the reason; see `CONTRIBUTING.md`)
 - the `.nvmrc` pin
 
 ## Contributing flow
