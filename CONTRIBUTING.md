@@ -59,9 +59,11 @@ order rather than looping. Start in `index.js` at the `Rule` visitor.
 - **Node.js** — this project uses [nvm](https://github.com/nvm-sh/nvm)
   for Node version management. Run `nvm use` in the repo root to pick
   up the version pinned in `.nvmrc` (install it with `nvm install`
-  first if you don't have it). Consumers only need Node `>=18` (see
-  `engines.node`), but the dev-tooling floor is higher — AVA 8
-  requires `^22.20 || ^24.12 || >=26` — and `.nvmrc` reflects that.
+  first if you don't have it). Development happens on Node 26.
+  Consumers need Node `>=24` (see `engines.node`). CI runs the full
+  suite on Node 24 & 26. The lint, coverage & release jobs read their
+  Node version from `.nvmrc`, so bumping the dev version is a one-line
+  change.
 - **Yarn 4 via Corepack** — this project uses Yarn 4. Run
   `corepack enable` once so `yarn` resolves to the pinned version in
   `package.json`. CI uses `yarn install --immutable`; run the same
@@ -94,6 +96,11 @@ treat it like release notes:
   with the observable behavior change.
 - Use markdown formatting best practices such as: inline `code` for symbols and options, links for
   issues/PRs, and lists when there's more than one item.
+- When a change drops Node versions from `engines.node`, explain why
+  with each dropped line's status from the
+  [Node.js release schedule](https://github.com/nodejs/release#release-schedule):
+  when it entered maintenance LTS or reached end-of-life, with dates.
+  Name the last major that still supports it.
 
 ### Adding a test
 
