@@ -159,8 +159,8 @@ Releases are automated via [Changesets](https://github.com/changesets/changesets
 When a PR that includes a changeset merges to `main`, the release
 workflow opens/updates a PR (bundling all
 pending changesets into a version bump + CHANGELOG entry). If that
-PR is the one being merged, CI will publish the new version to npm with
-provenance. Contributors don't cut releases directly, those steps are handled by the maintainers.
+PR is the one being merged, CI will publish the new version to npm through
+trusted publishing (OIDC, no token), with provenance. Contributors don't cut releases directly, those steps are handled by the maintainers.
 
 ## License
 
