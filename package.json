@@ -3,7 +3,7 @@
   "version": "5.0.0",
   "description": "Adds custom properties to the start of a declaration block and sorts them.",
   "license": "MPL-2.0",
-  "author": "Cassondra Roberts <castastrophe@users.noreply.github.com> (https://allons-y.llc)",
+  "author": "Cassondra Roberts <castastrophe@users.noreply.github.com> (https://allons-y.studio)",
   "repository": {
     "type": "git",
     "url": "https://github.com/castastrophe/postcss-custom-prop-sorting.git"
