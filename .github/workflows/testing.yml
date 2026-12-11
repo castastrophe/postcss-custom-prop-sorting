@@ -96,7 +96,7 @@ jobs:
           format: "markdown"
           output: "both"
       - name: Add coverage PR comment
-        uses: marocchino/sticky-pull-request-comment@v3.0.5
+        uses: marocchino/sticky-pull-request-comment@v4.0.0
         with:
           recreate: true
           path: code-coverage-results.md
