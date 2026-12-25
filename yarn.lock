@@ -330,12 +330,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@eslint/markdown@npm:^8.0.2":
-  version: 8.0.3
-  resolution: "@eslint/markdown@npm:8.0.3"
+"@eslint/markdown@npm:^9.0.0":
+  version: 9.1.0
+  resolution: "@eslint/markdown@npm:9.1.0"
   dependencies:
     "@eslint/core": "npm:^1.2.1"
-    "@eslint/plugin-kit": "npm:^0.7.2"
+    "@eslint/plugin-kit": "npm:^0.7.3"
     github-slugger: "npm:^2.0.0"
     mdast-util-from-markdown: "npm:^2.0.2"
     mdast-util-frontmatter: "npm:^2.0.1"
@@ -345,7 +345,7 @@ __metadata:
     micromark-extension-gfm: "npm:^3.0.0"
     micromark-extension-math: "npm:^3.1.0"
     micromark-util-normalize-identifier: "npm:^2.0.1"
-  checksum: 10c0/00f65a81786c5d286bf029a5eeb69a04bdd4993e363cd1a77b86100532440e47d46ae7757995515862513af3368a263f739fe5af170a5092af6bd8ef25cc980d
+  checksum: 10c0/dc2e0f8124abc7e8e627a44e9b76629f939a570c8bc6c4db7f364c465f2dcd1ad902a7d70f671d419bf1f2fe44b5ed46b95c0b490cce50190e3aa46473fcbeeb
   languageName: node
   linkType: hard
 
@@ -356,7 +356,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@eslint/plugin-kit@npm:^0.7.2, @eslint/plugin-kit@npm:^0.7.3":
+"@eslint/plugin-kit@npm:^0.7.3":
   version: 0.7.3
   resolution: "@eslint/plugin-kit@npm:0.7.3"
   dependencies:
@@ -3171,7 +3171,7 @@ __metadata:
   dependencies:
     "@changesets/changelog-github": "npm:^1.0.0"
     "@changesets/cli": "npm:^3.0.0"
-    "@eslint/markdown": "npm:^8.0.2"
+    "@eslint/markdown": "npm:^9.0.0"
     ava: "npm:^8.0.0"
     c8: "npm:^12.0.0"
     eslint: "npm:^10.0.0"
