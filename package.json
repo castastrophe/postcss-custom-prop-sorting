@@ -41,7 +41,7 @@
     "postcss": "^8.4.0"
   },
   "devDependencies": {
-    "@changesets/changelog-github": "^1.0.0",
+    "@changesets/changelog-github": "^2.0.0",
     "@changesets/cli": "^3.0.0",
     "@eslint/markdown": "^9.0.0",
     "ava": "^8.0.0",
