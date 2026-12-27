@@ -90,13 +90,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@changesets/changelog-github@npm:^1.0.0":
-  version: 1.0.1
-  resolution: "@changesets/changelog-github@npm:1.0.1"
+"@changesets/changelog-github@npm:^2.0.0":
+  version: 2.0.1
+  resolution: "@changesets/changelog-github@npm:2.0.1"
   dependencies:
     "@changesets/get-github-info": "npm:^1.0.1"
-    "@changesets/types": "npm:^7.0.0"
-  checksum: 10c0/d1538b48d8cfa8846ff5428f7c98301342378c5d8fe0c077679dfdcf373f53e989553783159e5e594cf292b61d303560d32de4abb57b77453cc0c872acc8420b
+    "@changesets/types": "npm:^7.1.0"
+  checksum: 10c0/edd381d360fd2a0341060855609c134377be10275c225a109a31986c647a40b193c48341f9b35a4739c8c011b1180592c78df7e614b05d9a3885348a49fa4a3d
   languageName: node
   linkType: hard
 
@@ -234,7 +234,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@changesets/types@npm:^7.0.0, @changesets/types@npm:^7.1.0":
+"@changesets/types@npm:^7.1.0":
   version: 7.1.0
   resolution: "@changesets/types@npm:7.1.0"
   checksum: 10c0/daff2248efbff94ded111fe86b49e9b7372eae3f5cd1773c8fe76e4d1b1a589617c448395d42070ed468c6723d52b8e9c616de5c7f79cc547f08f7714869259f
@@ -3169,7 +3169,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "postcss-custom-prop-sorting@workspace:."
   dependencies:
-    "@changesets/changelog-github": "npm:^1.0.0"
+    "@changesets/changelog-github": "npm:^2.0.0"
     "@changesets/cli": "npm:^3.0.0"
     "@eslint/markdown": "npm:^9.0.0"
     ava: "npm:^8.0.0"
